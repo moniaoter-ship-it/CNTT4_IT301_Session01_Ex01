@@ -8,6 +8,7 @@ Với 4 đơn điều kiện i < len(orders) - 1 chỉ cho i chạy từ 0 đế
 | Lượt | i | checked | Đơn đang xét | Ghi chú |
 # PHÂN TÍCH BÀI TẬP SESSION 01 - EX01
 | Lượt | i | checked | Đơn đang xét |
+|---|---|---|---|---|
 | 1 | 0 | 1 | DH0901 |
 | 2 | 1 | 1 | DH0902 |
 | 3 | 1 | 1 | DH0902 |
@@ -53,6 +54,7 @@ Xấu nhất: n bước, khi phải kiểm tra hết danh sách mới tìm thấ
 
 ## 7. Ba bộ dữ liệu thử
 | Trường hợp | Dữ liệu đầu vào | Kết quả mong đợi |
+|---|---|---|---|---|
 | Mã có trong danh sách | DH1002 trong danh sách today | (1, 2) |
 | Mã không có trong danh sách | DH9999 trong danh sách today | (None, 4) |
 | Danh sách rỗng | [] và mã DH1001 | (None, 0) |
