@@ -20,9 +20,11 @@ Vì đơn DH0902 đã bị hủy nên chương trình chạy lệnh continue, b�
 Dòng lệnh gây lỗi là continue
 sửa:
 checked += 1
+
 if orders[i]["status"] != "Đã hủy":
     if orders[i]["code"] == code:
         return i, checked
+
 i += 1
 
 ## 4. Đơn đã hủy có được cộng vào checked không?
